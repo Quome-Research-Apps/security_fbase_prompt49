@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant spread of delicious food on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1543339443-d4af28e9a265?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb29kJTIwc3ByZWFkfGVufDB8fHx8MTc2ODc4ODk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food spread"
+    },
+    {
+      "id": "restaurant-1",
+      "description": "A cozy and modern restaurant interior.",
+      "imageUrl": "https://images.unsplash.com/photo-1560130934-590b85fc08e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY4ODUxMzU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "restaurant-2",
+      "description": "A bustling Italian pizzeria with a brick oven.",
+      "imageUrl": "https://images.unsplash.com/photo-1696420691006-c5f5f4a5be14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaXp6ZXJpYSUyMGludGVyaW9yfGVufDB8fHx8MTc2ODg0MzYyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizzeria interior"
+    },
+    {
+      "id": "restaurant-3",
+      "description": "A fresh and green-themed vegan cafe.",
+      "imageUrl": "https://images.unsplash.com/photo-1598515502237-ee975b5a6e03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2ZWdhbiUyMGNhZmV8ZW58MHx8fHwxNzY4ODc3NDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegan cafe"
+    },
+    {
+      "id": "restaurant-4",
+      "description": "A lively sushi bar with chefs at work.",
+      "imageUrl": "https://images.unsplash.com/photo-1502364271109-0a9a75a2a9df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXNoaSUyMGJhcnxlbnwwfHx8fDE3Njg4Nzc0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi bar"
+    },
+    {
+      "id": "menu-item-1",
+      "description": "A delicious-looking cheeseburger with fries.",
+      "imageUrl": "https://images.unsplash.com/photo-1582762147088-0aee85cd50fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hlZXNlYnVyZ2VyJTIwZnJpZXN8ZW58MHx8fHwxNzY4NzU4NzA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger fries"
+    },
+    {
+      "id": "menu-item-2",
+      "description": "A classic pepperoni pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1628840042765-356cda07504e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3Njg4MTM0MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "menu-item-3",
+      "description": "A healthy quinoa salad bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1650539688297-88df97068f2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWlub2ElMjBzYWxhZHxlbnwwfHx8fDE3Njg4Nzc0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quinoa salad"
+    },
+    {
+      "id": "menu-item-4",
+      "description": "A colorful platter of assorted sushi rolls.",
+      "imageUrl": "https://images.unsplash.com/photo-1735190093631-d66ecd1bc433?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzY4ODc3NDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "menu-item-5",
+      "description": "A juicy grilled steak.",
+      "imageUrl": "https://images.unsplash.com/photo-1611171711791-b34fa42e9fc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmlsbGVkJTIwc3RlYWt8ZW58MHx8fHwxNzY4ODU0ODA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled steak"
+    },
+    {
+      "id": "menu-item-6",
+      "description": "A margherita pizza with fresh basil.",
+      "imageUrl": "https://images.unsplash.com/photo-1589187151053-5ec8818e661b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8fHx8MTc2ODgwNjg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "menu-item-7",
+      "description": "A vibrant green smoothie bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1610450624105-58a2f25f7911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbW9vdGhpZSUyMGJvd2x8ZW58MHx8fHwxNzY4ODA2MjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smoothie bowl"
+    },
+    {
+      "id": "menu-item-8",
+      "description": "A salmon avocado sushi roll.",
+      "imageUrl": "https://images.unsplash.com/photo-1657895116431-cc32a587af2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHJvbGx8ZW58MHx8fHwxNzY4Nzk5NjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi roll"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar of a smiling person.",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg4NzU1MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar of a person with glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg4NzU1MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar of another smiling person.",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg4NzU1MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "An overhead view of city streets on a map.",
+      "imageUrl": "https://images.unsplash.com/photo-1730317195705-8a265a59ed1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2ODc5Nzk0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
